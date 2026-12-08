@@ -78,16 +78,24 @@ Arguments are not just replies: they can develop into testable claims, traceable
 ## From disagreement to understanding
 
 ```mermaid
-flowchart LR
-    A["Explore a topic"] --> B["Discuss or debate"]
-    B --> C["Examine claims"]
-    C --> D["Connect evidence"]
-    D --> E["Ask better questions"]
-    E --> F["Evolve understanding"]
-    F -. "New perspectives" .-> B
+flowchart TD
+    A["Explore a topic"]
+    B["Discuss or debate"]
+    C["Examine claims"]
+    D["Connect evidence"]
+    E["Ask better questions"]
+    F["Evolve understanding"]
+
+    A --> B --> C --> D --> E --> F
 ```
 
+<sub>Understanding evolves as people revisit claims, bring new evidence, and ask new questions. The process is iterative, not a race to a verdict.</sub>
+
 The goal isn't forced consensus or an artificial winner. It's a conversation whose reasoning can be revisited, challenged, and improved.
+
+## Try the public beta
+
+Start by [exploring public deliberations](https://discora.in/explore). Open a [debate](https://discora.in/debates) to compare perspectives, or browse [discussions](https://discora.in/discussions) for collaborative inquiry. The public pages are a useful first look; participating in a conversation may require signing in.
 
 ## What makes it different
 
