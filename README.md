@@ -2,7 +2,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="middle"><img src="assets/discora-mark.png" width="48" alt="Discora logo" /></td>
+    <td align="center" valign="middle"><sub>&nbsp;</sub><br /><img src="assets/discora-mark.png" width="48" alt="Discora logo" /></td>
     <td align="center" valign="middle"><h1>Discora</h1></td>
   </tr>
 </table>
