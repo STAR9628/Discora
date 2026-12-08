@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/discora-mark.png" width="76" height="76" alt="Discora brand mark" />
-
-# Discora
+<h1><img src="assets/discora-mark.png" width="48" height="48" alt="Discora logo" /> Discora</h1>
 
 ### Understanding over engagement.
 
@@ -17,6 +15,47 @@ A space for structured debates, collaborative discussions, and evidence-linked i
 </div>
 
 ---
+
+## A look inside Discora
+
+<div align="center">
+
+**The Discora homepage**
+
+<img src="assets/Screenshot%202026-12-08%20190021.png" alt="Discora homepage with structured debate and open discussion highlights" width="100%" />
+
+<sub>Explore public deliberations and follow conversations built around claims, evidence, and reflection.</sub>
+
+</div>
+
+<br />
+
+| **Explore deliberations** | **Structured debates** |
+| :---: | :---: |
+| <img src="assets/Screenshot%202026-12-08%20190036.png" alt="Explore Deliberations with topic filters and room cards" width="100%" /> | <img src="assets/Screenshot%202026-12-08%20190050.png" alt="Debates directory with topic categories and structured debate cards" width="100%" /> |
+| Browse public discussions and debates by topic. | Compare positions and investigate opposing claims. |
+
+| **Collaborative discussions** | **About Discora** |
+| :---: | :---: |
+| <img src="assets/Screenshot%202026-12-08%20190103.png" alt="Discussions directory with collaborative inquiry rooms" width="100%" /> | <img src="assets/Screenshot%202026-12-08%20190154.png" alt="About Discora page highlighting understanding over engagement" width="100%" /> |
+| Discover conversations focused on shared understanding. | Explore the principles behind the product. |
+
+<details>
+<summary><strong>See the deliberation rooms</strong></summary>
+
+<br />
+
+**Discussion room**
+
+<img src="assets/Screenshot%202026-12-08%20190122.png" alt="Open discussion room with conversation, claims, inquiries, and understanding tabs" width="100%" />
+
+**Debate room**
+
+<img src="assets/Screenshot%202026-12-08%20190138.png" alt="Structured debate room with proposition, opposition, evidence, and conversation views" width="100%" />
+
+</details>
+
+<sub>Screenshots represent the public beta interface as of December 2026; appearance and features may evolve.</sub>
 
 ## An alternative to the endless comment thread
 
