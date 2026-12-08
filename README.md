@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/discora-mark.png" alt="Discora logo" width="74" />
-
-# Discora
+<h1 align="center"><img src="assets/discora-mark.png" width="48" align="absmiddle" alt="Discora logo" />&nbsp; Discora</h1>
 
 ### Understanding over engagement.
 
@@ -10,71 +8,96 @@
 
 Structured debates · Collaborative discussions · Evidence-linked thinking
 
-<p>
-  <a href="https://discora.in"><strong>Explore Discora</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://discora.in/explore">Browse conversations</a>
-  &nbsp; · &nbsp;
-  <a href="https://discora.in/about">Our philosophy</a>
-</p>
+[**Explore Discora**](https://discora.in) &nbsp;·&nbsp; [Browse conversations](https://discora.in/explore) &nbsp;·&nbsp; [About the project](https://discora.in/about)
 
-<sub>LIVE WEB APP &nbsp;•&nbsp; PUBLIC BETA &nbsp;•&nbsp; INDEPENDENTLY BUILT</sub>
+<sub>LIVE WEB APP &nbsp;·&nbsp; PUBLIC BETA &nbsp;·&nbsp; INDEPENDENTLY BUILT</sub>
 
 </div>
 
 ---
 
+## Conversations should lead somewhere
+
+Most platforms make it easy to react. **Discora makes it easier to reason.** Instead of losing every insight in an endless reply chain, conversations can develop into claims, supporting evidence, open questions, and a clearer picture of what people understand—or still disagree about.
+
 <div align="center">
+<img src="assets/Screenshot%202026-12-08%20190021.png" alt="Discora homepage featuring public discussions and debates" width="100%" />
 
-### Conversations should lead somewhere.
-
-Most platforms reward the endless comment thread. **Discora is designed to make reasoning easier to follow**—from a perspective, to a claim, to its evidence and the questions still open.
-
-<img src="assets/Screenshot%202026-12-08%20190021.png" alt="Discora public homepage, showing discovery and discussion experiences" width="100%" />
-
-<sub>Discora's public-beta homepage · December 2026</sub>
-
+<sub>A first look at Discora's public-beta interface.</sub>
 </div>
 
-## Explore the experience
+## Discover the product
 
-| **Discover conversations** | **Compare perspectives** |
+| **Discover what matters** | **Explore different sides** |
 | :---: | :---: |
-| <a href="https://discora.in/explore"><img src="assets/Screenshot%202026-12-08%20190036.png" alt="Browse Discora discussions and debates with topic filters" width="100%" /></a> | <a href="https://discora.in/debates"><img src="assets/Screenshot%202026-12-08%20190050.png" alt="Discora structured debates directory" width="100%" /></a> |
-| Browse topics and find a conversation worth joining. | Explore structured debates and opposing positions. |
-| **[Explore topics](https://discora.in/explore)** | **[See debates](https://discora.in/debates)** |
+| <a href="https://discora.in/explore"><img src="assets/Screenshot%202026-12-08%20190036.png" alt="Discora explore page with topic filters and conversations" width="100%" /></a> | <a href="https://discora.in/debates"><img src="assets/Screenshot%202026-12-08%20190050.png" alt="Structured debates directory with opposing perspectives" width="100%" /></a> |
+| Find debates and discussions worth exploring, with topic-based discovery. | Enter debates designed to examine ideas from more than one perspective. |
+| **[Explore deliberations](https://discora.in/explore)** | **[Browse debates](https://discora.in/debates)** |
 
-| **Think together** | **Explore the philosophy** |
+| **Think together** | **Understand the vision** |
 | :---: | :---: |
-| <a href="https://discora.in/discussions"><img src="assets/Screenshot%202026-12-08%20190103.png" alt="Discora collaborative discussions directory" width="100%" /></a> | <a href="https://discora.in/about"><img src="assets/Screenshot%202026-12-08%20190154.png" alt="About Discora page introducing understanding over engagement" width="100%" /></a> |
-| Follow shared inquiry, not just the loudest reply. | See why the platform values openness and context. |
-| **[See discussions](https://discora.in/discussions)** | **[About Discora](https://discora.in/about)** |
+| <a href="https://discora.in/discussions"><img src="assets/Screenshot%202026-12-08%20190103.png" alt="Discora discussions directory" width="100%" /></a> | <a href="https://discora.in/about"><img src="assets/Screenshot%202026-12-08%20190154.png" alt="About Discora and its product principles" width="100%" /></a> |
+| Follow collaborative conversations that are built around inquiry rather than winning. | Learn why better questions, evidence, and intellectual openness shape the experience. |
+| **[Browse discussions](https://discora.in/discussions)** | **[About Discora](https://discora.in/about)** |
 
-<details>
-<summary><strong>Inside the rooms · See the full conversation interface</strong></summary>
+## Two ways to think together
 
-<br />
-
-**Collaborative discussion**
-
-<img src="assets/Screenshot%202026-12-08%20190122.png" alt="Discussion room showing contributions, claims, inquiries, and understanding" width="100%" />
-
-**Structured debate**
-
-<img src="assets/Screenshot%202026-12-08%20190138.png" alt="Debate room showing arguments, evidence, and opposing positions" width="100%" />
-
-</details>
-
-<sub>These screenshots reflect the December 2026 public beta. The interface may change as the product evolves.</sub>
-
-## Built for a different kind of conversation
-
-| | |
+| **Structured debates** | **Collaborative discussions** |
 | :--- | :--- |
-| **01 · Deliberate** | Debate distinct positions or investigate a topic together in a discussion. |
-| **02 · Examine** | Separate claims, evidence, and questions from the conversation around them. |
-| **03 · Revisit** | Return to saved ideas, track open inquiries, and see how understanding develops. |
-| **04 · Stay open** | Change your mind when the evidence changes. Understanding matters more than winning. |
+| A defined question or proposition gives a debate direction. Participants can explore differing sides, inspect arguments, and examine what supports or challenges each position. | An open-ended topic lets people investigate an issue together. Contributions, claims, evidence, and questions help the discussion progress beyond isolated comments. |
+| **Designed for:** comparing competing perspectives. | **Designed for:** building shared understanding. |
+
+### Inside a debate
+
+<div align="center">
+<img src="assets/Screenshot%202026-12-08%20190138.png" alt="Discora debate room with arguments and evidence views" width="100%" />
+<sub>Structured debate room · Perspective, reasoning, and evidence in context.</sub>
+</div>
+
+### Inside a discussion
+
+<div align="center">
+<img src="assets/Screenshot%202026-12-08%20190122.png" alt="Discora discussion room with contributions and structured reasoning tabs" width="100%" />
+<sub>Collaborative discussion room · Conversation, claims, inquiries, and understanding.</sub>
+</div>
+
+## Features that make conversations more useful
+
+### 01 · Discover and participate
+
+| Feature | What it brings to Discora |
+| :--- | :--- |
+| **Topic exploration** | Browse public debates and discussions and discover conversations across topics. |
+| **Debate and discussion creation** | Start a structured proposition or an open collaborative inquiry. |
+| **Conversation threads** | Contribute to an evolving exchange while keeping the surrounding discussion accessible. |
+| **Public and private rooms** | Use public conversations for open participation, with supported private-room experiences for invited participants. |
+| **Room invitations** | Bring relevant people into conversations rather than relying solely on a public feed. |
+
+### 02 · Go beyond the comment thread
+
+| Feature | What it brings to Discora |
+| :--- | :--- |
+| **Claims and arguments** | Make an idea explicit so it can be examined instead of buried in replies. |
+| **Evidence and sources** | Connect supporting material with the reasoning it relates to. |
+| **Inquiries and responses** | Surface unanswered questions and follow attempts to address them. |
+| **Structured room views** | Move between the conversation, claims, evidence, and questions without losing the room context. |
+| **Evolving understanding** | Revisit where a discussion stands, including what is resolved and what remains open. |
+
+### 03 · Keep your thinking connected
+
+| Feature | What it brings to Discora |
+| :--- | :--- |
+| **Personal workspace** | Return to deliberations and activity relevant to you. |
+| **Saved content** | Keep useful ideas, discussions, and research close for later reflection. |
+| **Profiles and connections** | Recognize participants and maintain connections across conversations. |
+| **Invitations and notifications** | Follow participation and relevant room activity without manually revisiting everything. |
+| **Sharing and discovery** | Help others find public conversations and continue them in context. |
+
+### 04 · Thoughtful product foundations
+
+Discora also includes account and profile management, moderation and reporting experiences, responsive layouts, and product guidance. These are part of making a structured conversation platform usable—not simply adding more ways to post.
+
+<sub>Features and availability can evolve during public beta. Some actions require signing in, and private content remains subject to room access rules.</sub>
 
 ## From disagreement to understanding
 
@@ -90,32 +113,44 @@ flowchart TD
     A --> B --> C --> D --> E --> F
 ```
 
-The process is iterative: fresh perspectives, stronger evidence, and better questions can always reshape the conversation. **The goal is clearer understanding, not forced consensus.**
+The goal isn't forced consensus or an artificial winner. New perspectives and stronger evidence can change what participants think. **Changing your mind when the evidence changes is a strength.**
 
-## Under the hood
+## Built as a real, deployed product
 
-Discora is a **solo-developed, live full-stack application**.
+Discora is a **solo-developed full-stack application** available as a public beta at [discora.in](https://discora.in).
 
-| Application | Data & identity | Delivery & observability |
-| :--- | :--- | :--- |
-| Next.js · React · TypeScript · Tailwind CSS | PostgreSQL · Supabase | Netlify · Sentry |
+| Layer | Technology |
+| :--- | :--- |
+| **Application** | Next.js · React · TypeScript |
+| **Interface** | Tailwind CSS · component-driven UI |
+| **Data and authentication** | PostgreSQL · Supabase |
+| **Hosting** | Netlify |
+| **Observability** | Sentry |
 
-<sub>This is a high-level overview, not a publication of private implementation or operational details.</sub>
+<sub>This is a public-facing technology overview—not a publication of private infrastructure, database design, or internal operational procedures.</sub>
 
-## Try Discora
+## Explore it yourself
 
-**[Explore the public beta at discora.in](https://discora.in)**. Start with public [debates](https://discora.in/debates) or [discussions](https://discora.in/discussions); signing in may be required to participate.
+<div align="center">
+
+**The best way to understand Discora is to explore a conversation.**
+
+[**Visit Discora**](https://discora.in) &nbsp;·&nbsp; [Explore](https://discora.in/explore) &nbsp;·&nbsp; [Debates](https://discora.in/debates) &nbsp;·&nbsp; [Discussions](https://discora.in/discussions)
+
+</div>
 
 <details>
-<summary><strong>Repository information and policies</strong></summary>
+<summary><strong>Repository information, responsible disclosure, and reuse</strong></summary>
 
 <br />
 
-This repository is the **public product showcase**, not the application source distribution. The source code, backend, database migrations, and private operational material are maintained separately.
+This repository is Discora's **public product showcase**. Application source, backend code, database migrations, deployment tooling, and private operations are maintained separately and are not distributed here.
 
 - [Product principles](docs/PRODUCT.md)
-- [Responsible security disclosure](SECURITY.md)
+- [Responsible security reporting](SECURITY.md)
 - [Copyright and reuse](COPYRIGHT.md)
+
+The screenshots show the December 2026 public-beta experience. Features and visual design may evolve.
 
 </details>
 
@@ -125,8 +160,8 @@ This repository is the **public product showcase**, not the application source d
 
 **Better conversations start with the willingness to understand.**
 
-[Visit Discora](https://discora.in) &nbsp;·&nbsp; [About](https://discora.in/about) &nbsp;·&nbsp; [Privacy](https://discora.in/privacy) &nbsp;·&nbsp; [Terms](https://discora.in/terms)
+[About](https://discora.in/about) &nbsp;·&nbsp; [Community guidelines](https://discora.in/guidelines) &nbsp;·&nbsp; [Privacy](https://discora.in/privacy) &nbsp;·&nbsp; [Terms](https://discora.in/terms)
 
-<sub>© 2026 Discora. All rights reserved. Public showcase; application source is not open source.</sub>
+<sub>© 2026 Discora. All rights reserved. Not an open-source distribution of the application.</sub>
 
 </div>
