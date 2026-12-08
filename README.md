@@ -1,6 +1,11 @@
 <div align="center">
 
-<h1 align="center"><img src="assets/discora-mark.png" width="36" align="absmiddle" alt="" /> Discora</h1>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle"><img src="assets/discora-mark.png" width="48" alt="Discora logo" /></td>
+    <td align="center" valign="middle"><h1>Discora</h1></td>
+  </tr>
+</table>
 
 ### Understanding over engagement.
 
