@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 align="center"><img src="assets/discora-mark.png" width="48" align="absmiddle" alt="Discora logo" />&nbsp; Discora</h1>
+<h1 align="center"><img src="assets/discora-mark.png" width="36" align="absmiddle" alt="" /> Discora</h1>
 
 ### Understanding over engagement.
 
@@ -47,19 +47,30 @@ Most platforms make it easy to react. **Discora makes it easier to reason.** Ins
 | A defined question or proposition gives a debate direction. Participants can explore differing sides, inspect arguments, and examine what supports or challenges each position. | An open-ended topic lets people investigate an issue together. Contributions, claims, evidence, and questions help the discussion progress beyond isolated comments. |
 | **Designed for:** comparing competing perspectives. | **Designed for:** building shared understanding. |
 
-### Inside a debate
+<details>
+<summary><strong>Inside the rooms · See the full discussion and debate interfaces</strong></summary>
+
+<br />
+
+**Structured debate room**
 
 <div align="center">
 <img src="assets/Screenshot%202026-12-08%20190138.png" alt="Discora debate room with arguments and evidence views" width="100%" />
-<sub>Structured debate room · Perspective, reasoning, and evidence in context.</sub>
+
+<sub>Perspective, reasoning, and evidence in context.</sub>
 </div>
 
-### Inside a discussion
+<br />
+
+**Collaborative discussion room**
 
 <div align="center">
 <img src="assets/Screenshot%202026-12-08%20190122.png" alt="Discora discussion room with contributions and structured reasoning tabs" width="100%" />
-<sub>Collaborative discussion room · Conversation, claims, inquiries, and understanding.</sub>
+
+<sub>Conversation, claims, inquiries, and understanding.</sub>
 </div>
+
+</details>
 
 ## Features that make conversations more useful
 
